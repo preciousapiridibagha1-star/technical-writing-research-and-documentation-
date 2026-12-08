@@ -35,7 +35,7 @@ For application planning, see the [Opportunity Evidence Map](fellowship-alignmen
 | **3. Research & Analytical Writing** | Source evaluation, Nigeria-focused research, comparisons and evidence limitations | [Research index](research/README.md) |
 | **4. Internet Governance & Digital Policy** | Internet governance, meaningful access and Nigeria-focused digital policy | [Policy evidence brief](master-portfolio/04-internet-governance-digital-policy.md) |
 | **5. Technical Writing & Documentation** | Product explanations, FAQs, user guidance, README writing and documentation review | [Technical writing samples](technical-guides/README.md) · [Master portfolio evidence](master-portfolio/05-technical-writing-documentation.md) |
-| **6. Project & Programme Delivery** | Problem definition, scope, requirements, milestones, risks and acceptance evidence | [Delivery evidence](master-portfolio/06-project-programme-delivery.md) · [Vantage project](projects/vantage-automata/README.md) |
+| **6. Project & Programme Delivery** | Scope, milestones, acceptance criteria, risk and delivery evidence | [Delivery evidence](master-portfolio/06-project-programme-delivery.md) · [Vantage project](projects/vantage-automata/README.md) |
 | **7. Open-source Contribution Record** | Actual upstream submissions, review status and contribution screening | [Open-source contribution index](contributions/open-source/README.md) |
 
 The six capability pages are the core Master Portfolio. Open-source contributions are tracked separately as an external evidence record.
@@ -44,10 +44,11 @@ The six capability pages are the core Master Portfolio. Open-source contribution
 
 The [CORA AI MVP](projects/cora-ai/README.md) is the defined project: a small AI-assisted application for purpose-specific consent, withdrawal, access permission checks and audit history. Its AI assistant guides operation but cannot grant consent or override the deterministic permission service. The demonstrator is scoped to synthetic data and is not presented as a production deployment or host-approved integration.
 
-## Selected independent research
+## Selected research
 
-These are self-directed, public-source research and analytical outputs; they are not presented as peer-reviewed publications or original field research.
+These are public-source research and analytical outputs. The individual documents state whether they are desk research, AI-assisted synthesis, field research or another form of work; they are not presented as peer-reviewed publications unless explicitly identified.
 
+- [Governing Digital Minds Under Uncertainty](research/digital-minds-governance-under-uncertainty.md) — AI-assisted desk-research synthesis on human–AI relationships, personalized agents, AI welfare and governance, with a Nigerian data-protection lens.
 - [AI Documentation Accountability Research Collection](research/README.md#ai-documentation-accountability-research-collection) — four connected reports, a reusable seven-layer review tool and a second-provider case study.
 - [The Talent Paradox: Skilled Migration, Remittances and Digital Work in Nigeria](research/talent-paradox-skilled-migration-digital-work-nigeria.md)
 - [AI Job-Search Platforms: Updated Comparison, November 2026](research/ai-job-search-platforms/updated-comparison-november-2026.md)
@@ -62,7 +63,7 @@ These are self-directed, public-source research and analytical outputs; they are
 - [AI-Powered Organisational Intelligence Platform](projects/organisational-intelligence-platform/README.md) — product concept and limited backend proof of concept using synthetic data; not a complete MVP or production system.
 - [CORA AI](projects/cora-ai/README.md) — independent prototype for purpose-specific consent and deterministic data-use permissions; interactive browser UI and SQLite-backed API implemented with synthetic data. Not host-approved, community-validated or production-ready.
 - [Architecture & Implementation Guide](projects/architecture-and-implementation/README.md) — explains how to interpret the Vantage and Jarvis designs without confusing vision diagrams with working software.
-- [Cloud Infrastructure & Open Source](projects/cloud-infrastructure-and-open-source/README.md) — technical overviews and research notes.
+- [Cloud Infrastructure & Open Source](projects/cloud-infrastructure-and-open-source/README.md) — technical overviews and research.
 
 See [Projects Index](projects/README.md) for the full catalogue and project-document links.
 
@@ -74,8 +75,6 @@ See [Projects Index](projects/README.md) for the full catalogue and project-docu
 - [Research brief](project-4-research-brief.md)
 - [Documentation review report](project-5-documentation-review-report.md)
 - [Technical writing guide and examples](technical-guides/README.md)
-
-The four category-level samples are illustrative examples, not vendor-verified documentation for a named commercial product.
 
 ## Open-source contributions
 
@@ -99,8 +98,8 @@ NetHope Humanitarian AI Research Fellowship is retained as the eighth opportunit
 ## How to navigate this repository
 
 - **Want the overall argument and strongest evidence?** Start with [Master Portfolio](master-portfolio/README.md).
-- **Want to understand one project?** Open its folder-level README first, then follow its document links.
-- **Want to inspect research?** Start with [Research Portfolio](research/README.md).
+- **Want to understand one project?** Open its folder-level `README.md` first, then follow its document links.
+- **Want to inspect research?** Start with the [Research Portfolio](research/README.md).
 - **Want to assess actual implementation?** Start with [Projects Index](projects/README.md), then inspect the relevant prototype and test instructions.
 - **Want to check contribution status?** Use [Open-source Contributions](contributions/open-source/README.md).
 - **Want the exact location of a file?** Use the [Repository Guide](REPOSITORY-GUIDE.md).
