@@ -409,7 +409,7 @@ The cross-country result is described as early evidence. It should not be genera
 
 ### 10.7 Two precautionary approaches — and a reason to question both
 
-One proposal discussed in digital-minds research is a **design policy of the excluded middle**: avoid deliberately creating systems whose moral status is unclear when that uncertainty can be avoided. The proposal is associated with philosopher Eric Schwitzgebel and is summarised in the [Digital Minds Guide's research map](https://digitalminds.guide/research-areas) ([source 31]). The attraction is that developers should not create potentially welfare-relevant systems casually and then leave society to manage the consequences.
+One proposal discussed in digital-minds research is a **design policy of the excluded middle**: avoid deliberately creating systems whose moral status is unclear when that uncertainty can be avoided. The proposal is associated with philosopher Eric Schwitzgebel, who argues that AI systems should not be designed in ways that leave their moral standing genuinely unclear ([source 31]). The [Digital Minds Guide's research map](https://digitalminds.guide/research-areas) also places this proposal within the wider governance field ([source 33]). The attraction is that developers should not create potentially welfare-relevant systems casually and then leave society to manage the consequences.
 
 A related decision principle is to look for actions that remain beneficial across several plausible views of consciousness and moral status. This is often more practical than pretending that one uncertain theory has already won.
 
@@ -551,9 +551,11 @@ The sources below are grouped by the question they help answer. The links lead t
 
 ### I. Field overviews and governance proposals
 
-31. **Digital Minds Guide.** [Research Areas](https://digitalminds.guide/research-areas). Curated map of research on digital minds and governance, including the design policy of the excluded middle and emerging policy approaches. It is a field guide, not a peer-reviewed journal.
+31. **Schwitzgebel, E. (2023).** [AI systems must not confuse users about their sentience or moral status](https://doi.org/10.1016/j.patter.2023.100818). *Patterns*, 4(8), 100818. A peer-reviewed perspective proposing that AI systems should not be designed so that their moral status is unclear, and that their interfaces should invite appropriate emotional responses.
 
 32. **Fenwick, C. (2024).** [Moral status of digital minds](https://80000hours.org/problem-profiles/moral-status-digital-minds/). *80,000 Hours* problem profile. Explains the potential costs of both over-attributing and under-attributing moral status and maps arguments about the importance and tractability of the field. It represents the organisation's assessment, not a scientific consensus.
+
+33. **Digital Minds Guide.** [Research Areas](https://digitalminds.guide/research-areas). Curated map of research on digital minds and governance, including governance proposals and emerging research areas. It is a field guide, not a peer-reviewed journal.
 
 ### H. Law and public attitudes
 
