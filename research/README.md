@@ -2,6 +2,10 @@
 
 This section contains research projects and the methods used to produce them. Each published document identifies its question, scope, sources, method, findings, limitations and practical implications.
 
+## Digital minds research
+
+- **[Governing Digital Minds Under Uncertainty: Human–AI Relationships, Personalized Agents, and Moral Status](digital-minds-governance-under-uncertainty.md)** — an AI-assisted public-source desk-research synthesis examining the distinction between human responses to AI and uncertainty about AI consciousness or welfare. It connects personalized systems, human–AI relationships, delegated authority, AI welfare and governance, with a Nigerian data-protection lens. It is not a systematic review, original fieldwork or a consciousness assessment; the report states its AI assistance and limitations.
+
 ## AI Documentation Accountability Research Collection
 
 This is a connected four-paper research sequence, not four unrelated essays. It examines how AI documentation can support accountability, how existing documentation approaches fit together, and how a layered review structure can be applied to public model documentation.
