@@ -4,7 +4,7 @@ This section contains research projects and the methods used to produce them. Ea
 
 ## Digital minds research
 
-- **[Governing Digital Minds Under Uncertainty: Human–AI Relationships, Personalized Agents, and Moral Status](digital-minds-governance-under-uncertainty.md)** — an AI-assisted public-source desk-research synthesis examining the distinction between human responses to AI and uncertainty about AI consciousness or welfare. It connects personalized systems, human–AI relationships, delegated authority, AI welfare and governance, with a Nigerian data-protection lens. It is not a systematic review, original fieldwork or a consciousness assessment; the report states its AI assistance and limitations.
+- **[Digital Minds: Can AI Have a Mind of Its Own?](digital-minds-governance-under-uncertainty.md)** — a balanced public-source review of the arguments for and against artificial consciousness, what research says about human–AI relationships, AI welfare, and what society can do while the evidence remains uncertain. It includes direct links to the papers and research platforms used. It is a focused narrative review, not original fieldwork or a consciousness assessment.
 
 ## AI Documentation Accountability Research Collection
 
