@@ -1,6 +1,6 @@
 # Cambridge Digital Minds Fellowship 2027 — Preparation Phases & Learning Reference
 
-**Purpose:** This is our private working reference for learning, research scheduling, portfolio review and application preparation. It is not a research report and is not presented as evidence of completed research.  
+**Purpose:** This is our working reference for learning, research scheduling, portfolio review and application preparation. It is not a research report and is not presented as evidence of completed research.  
 **Last updated:** 8 December 2026  
 **Preparation milestone:** 10 December 2026  
 **Application deadline:** 31 January 2027  
