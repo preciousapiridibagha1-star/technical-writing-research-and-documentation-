@@ -431,16 +431,19 @@ A balanced position should not treat these as one argument. The possibility of c
 
 ## 12. The most important questions that remain open
 
-The research points to several questions that still need better answers.
+The research points to several questions that still need better answers. These are not simply topics that have not been discussed; they are areas where the available methods, evidence or coverage remain weak.
 
-1. **What is the best scientific explanation of consciousness?** Researchers need stronger tests that can compare competing theories.
-2. **Which features would matter in an AI system?** A system may have memory, feedback, self-monitoring or agency without it being clear whether those features create experience.
-3. **How should evidence be weighed?** Behaviour, internal design, self-reports and comparisons with living systems may all matter, but none should be treated as a simple answer on its own.
-4. **How common are close relationships with AI?** More research is needed across countries, age groups, cultures and types of systems.
-5. **When does AI companionship help or harm?** The evidence is mixed, and long-term effects are not yet clear.
-6. **What should count as AI welfare?** Researchers need to explain what could make an artificial system's life go better or worse for it.
-7. **How should society act before certainty is possible?** Waiting for perfect evidence may be too slow, but acting as though uncertain claims are facts may also cause harm.
-8. **How should AI systems treat one another?** The growth of multi-agent systems creates questions that current AI governance has only begun to address.
+1. **Can competing theories be tested against the same evidence?** Researchers need stronger experiments that make different theories risk being wrong, rather than interpreting the same result in different ways.
+2. **Which features are necessary, and which are only correlated?** Memory, feedback, self-monitoring, attention, agency and emotion-like representations may be relevant, but researchers do not yet know which are necessary or sufficient for experience.
+3. **Can assessments distinguish a real signal from learned performance?** Models may learn the language and response patterns used in evaluations. Better adversarial tests, independent replication and tests that do not depend on self-report are needed.
+4. **How should evidence from different methods be combined?** Behaviour, internal mechanisms, architecture, self-reports and comparisons with living systems each have limitations. There is no agreed method for weighting them.
+5. **How stable are findings across models and time?** Results from one model, training run or prompt setting may not generalise to another model or later version. Longitudinal and cross-lab comparisons are scarce.
+6. **What do public-attitude surveys really tell us?** The AIMS survey provides useful US evidence, and early US–China comparisons exist. But there is not yet a strong, globally comparable body of representative survey data. Nigeria and many other regions are not adequately represented in the sources reviewed here.
+7. **When does AI companionship help or harm over time?** Existing studies use different definitions and measures; many are qualitative or correlational, and long-term causal evidence remains limited.
+8. **What would count as welfare for a digital system?** Researchers need clearer accounts of what could make an artificial system's condition better or worse for it, and how that could be measured without assuming consciousness in advance.
+9. **How should legal rules respond to changing evidence?** Legislatures need to distinguish accountability rules from claims about consciousness, and consider whether review mechanisms are needed as scientific understanding changes.
+10. **What is a proportionate precaution?** Researchers need to compare the costs of overlooking a morally considerable system with the costs of false attribution, diverted resources and weakened human protections.
+11. **How should AI systems treat one another?** Multi-agent systems create questions about delegation, cooperation, coercion, copying and shutdown, but the moral relevance of these actions remains uncertain.
 
 ## 13. Overall conclusion
 
