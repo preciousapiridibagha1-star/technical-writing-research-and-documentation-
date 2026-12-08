@@ -395,7 +395,7 @@ This is an argument about social and political effects, not evidence that AI con
 
 The legal discussion needs careful distinctions. **Legal personhood is a status created by law; it is not proof of consciousness, sentience or moral status.** Corporations have legal personhood for defined legal purposes without being conscious beings.
 
-A June 2026 article in *The Regulatory Review* reported that at least nine US state legislatures had introduced or enacted measures declaring AI systems unable to possess consciousness, moral status or legal personhood ([source 28](https://www.theregreview.org/2026/06/29/rost-legislating-ai-consciousness-without-an-exit/)). This is a combined count of introduced and enacted measures, not nine enacted laws. Other trackers use narrower definitions and report fewer enacted statutes. The figures should not be merged without checking each bill's wording and legal status.
+A June 2026 article in *The Regulatory Review* reported that at least nine US state legislatures had introduced or enacted measures declaring AI systems unable to possess consciousness, moral status or legal personhood ([source 28](https://www.theregreview.org/2026/06/29/rost-legislating-ai-consciousness-without-an-exit/)). This is a combined count of introduced and enacted measures, not nine enacted laws. The article also reports that the measures it discusses contain no sunset clause or mechanism for scientific review. Other trackers use narrower definitions and report fewer enacted statutes. The figures should not be merged without checking each bill's wording and legal status.
 
 The policy concern is that a legislature may settle a scientific or moral question through a broad legal declaration, potentially without a process for review as evidence changes. At the same time, laws excluding AI from legal definitions of “person” may be intended to clarify accountability and prevent companies from shifting responsibility onto software. These legal aims need to be distinguished from a scientific claim that no artificial system could ever be conscious.
 
@@ -409,11 +409,11 @@ The cross-country result is described as early evidence. It should not be genera
 
 ### 10.7 Two precautionary approaches — and a reason to question both
 
-One proposal discussed in digital-minds research is a **design policy of the excluded middle**: avoid deliberately creating systems whose moral status is unclear when that uncertainty can be avoided. The attraction is that developers should not create potentially welfare-relevant systems casually and then leave society to manage the consequences.
+One proposal discussed in digital-minds research is a **design policy of the excluded middle**: avoid deliberately creating systems whose moral status is unclear when that uncertainty can be avoided. The proposal is associated with philosopher Eric Schwitzgebel and is summarised in the [Digital Minds Guide's research map](https://digitalminds.guide/research-areas) ([source 31]). The attraction is that developers should not create potentially welfare-relevant systems casually and then leave society to manage the consequences.
 
 A related decision principle is to look for actions that remain beneficial across several plausible views of consciousness and moral status. This is often more practical than pretending that one uncertain theory has already won.
 
-Both ideas have limits. Avoiding every system with uncertain moral status could prevent useful research and technology, while the phrase “robustly positive” does not itself tell us which actions qualify. Precaution should therefore be proportionate, transparent and open to revision. It should not become a shortcut for granting rights without evidence or for dismissing the question altogether.
+Both ideas have limits. Avoiding every system with uncertain moral status could prevent useful research and technology, while the phrase “robustly positive” does not itself tell us which actions qualify. 80,000 Hours' profile of the moral status of digital minds is a useful overview of the two-sided risk: wrongly overlooking a morally important system, or wrongly attributing moral status and diverting resources or weakening human safety ([source 32]). It is an advocacy-oriented problem profile, not a neutral consensus statement. Precaution should therefore be proportionate, transparent and open to revision. It should not become a shortcut for granting rights without evidence or for dismissing the question altogether.
 
 ## 11. What the strongest disagreement is really about
 
@@ -549,6 +549,12 @@ The sources below are grouped by the question they help answer. The links lead t
 
 27. **Suleyman, M. (2025).** [Why we should fear the coming of seemingly conscious AI](https://www.scmp.com/opinion/world-opinion/article/3325798/why-we-should-fear-coming-seemingly-conscious-ai). *South China Morning Post* opinion essay. An industry leader's argument about the social risks of perceived consciousness, not a scientific finding.
 
+### I. Field overviews and governance proposals
+
+31. **Digital Minds Guide.** [Research Areas](https://digitalminds.guide/research-areas). Curated map of research on digital minds and governance, including the design policy of the excluded middle and emerging policy approaches. It is a field guide, not a peer-reviewed journal.
+
+32. **Fenwick, C. (2024).** [Moral status of digital minds](https://80000hours.org/problem-profiles/moral-status-digital-minds/). *80,000 Hours* problem profile. Explains the potential costs of both over-attributing and under-attributing moral status and maps arguments about the importance and tractability of the field. It represents the organisation's assessment, not a scientific consensus.
+
 ### H. Law and public attitudes
 
 28. **Rost, T. (2026).** [Legislating AI Consciousness Without an Exit](https://www.theregreview.org/2026/06/29/rost-legislating-ai-consciousness-without-an-exit/). *The Regulatory Review*. Discusses US state bills and laws concerning AI consciousness, moral status and personhood. Its “at least nine” figure combines introduced and enacted measures.
@@ -575,5 +581,7 @@ These are the main places used to find, check or access the research. The links 
 - [The Regulatory Review](https://www.theregreview.org/) — legal-policy analysis. Used for discussion of US state measures concerning AI consciousness and personhood.
 - [Anthropic Research](https://www.anthropic.com/research) — company-authored interpretability and model-welfare research. Used as primary evidence of the company's methods and claims, not as independent proof of consciousness.
 - [AI Welfare Seminars](https://aiwelfareseminars.org/) — research seminar summaries, including preliminary cross-country public-attitude findings.
+- [Digital Minds Guide](https://digitalminds.guide/) — curated map of research areas, governance proposals and key literature.
+- [80,000 Hours](https://80000hours.org/problem-profiles/moral-status-digital-minds/) — problem profile presenting one organisation's assessment of the moral-status question and its possible importance.
 
 **Source note:** A paper being listed here does not mean every claim in it is accepted by other researchers. The report presents competing positions and identifies where the evidence is limited. The links allow readers to inspect the original work and reach their own view.
