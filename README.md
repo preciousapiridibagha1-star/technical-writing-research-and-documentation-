@@ -48,7 +48,7 @@ The [CORA AI MVP](projects/cora-ai/README.md) is the defined project: a small AI
 
 These are public-source research and analytical outputs. The individual documents state whether they are desk research, AI-assisted synthesis, field research or another form of work; they are not presented as peer-reviewed publications unless explicitly identified.
 
-- [Governing Digital Minds Under Uncertainty](research/digital-minds-governance-under-uncertainty.md) — AI-assisted desk-research synthesis on human–AI relationships, personalized agents, AI welfare and governance, with a Nigerian data-protection lens.
+- [Digital Minds: Can AI Have a Mind of Its Own?](research/digital-minds-governance-under-uncertainty.md) — a balanced review of arguments for and against artificial consciousness, human–AI relationships, AI welfare and possible governance responses.
 - [AI Documentation Accountability Research Collection](research/README.md#ai-documentation-accountability-research-collection) — four connected reports, a reusable seven-layer review tool and a second-provider case study.
 - [The Talent Paradox: Skilled Migration, Remittances and Digital Work in Nigeria](research/talent-paradox-skilled-migration-digital-work-nigeria.md)
 - [AI Job-Search Platforms: Updated Comparison, November 2026](research/ai-job-search-platforms/updated-comparison-november-2026.md)
