@@ -17,7 +17,7 @@ This is not simply preparation to fill out an application form. It has four conn
 
 1. **Learn the field:** understand the central concepts, disagreements, evidence and uncertainties.
 2. **Study the research:** read important sources, understand their methods and limitations, and develop an independent view rather than memorising summaries.
-3. **Connect the field to existing work:** identify what the portfolio already demonstrates, what it does not demonstrate, and where the next research question comes from.
+3. **Keep the research clear:** build a standalone understanding of the field. Existing portfolio projects remain in their own documents and are not copied into the digital-minds research report.
 4. **Prepare for selection:** write honest application answers and practise explaining the topic clearly in a conversation or interview.
 
 The goal is not to pretend to be an established digital-minds researcher. It is to develop a well-informed, defensible research interest and show the ability to learn, reason, investigate and communicate.
@@ -38,21 +38,15 @@ The first two areas already create practical governance questions. The third rem
 
 ### Main research output
 
-[**Governing Digital Minds Under Uncertainty: Human–AI Relationships, Personalized Agents, and Moral Status**](digital-minds-governance-under-uncertainty.md)
+[**Digital Minds: Can AI Have a Mind of Its Own?**](digital-minds-governance-under-uncertainty.md)
 
-This is an AI-assisted public-source desk-research synthesis prepared on 8 December 2026. It covers definitions, consciousness research, human–AI relationships, personalized agents, delegated authority, AI welfare, inter-AI morality, governance and a Nigerian data-protection lens.
+This is a focused, AI-assisted public-source review prepared on 8 December 2026. It sets out the case for and against artificial consciousness, examines research on human–AI relationships, considers AI welfare and reviews questions for future governance. Direct links to the papers and research platforms are included.
 
-It is not a systematic review, original field research, peer-reviewed publication, legal opinion or test of whether a model is conscious. The source links and limitations are included. Precious must study, challenge, verify and revise the work before presenting it as evidence of independent research judgement.
+It is not a formal systematic review, original field research, a peer-reviewed publication or a test of whether a model is conscious. The next step is to study the sources, check the arguments and build an independent understanding of the subject.
 
-### Existing portfolio evidence to connect
+### Keeping the portfolio separate
 
-- [CORA AI](../projects/cora-ai/README.md): purpose-specific consent, withdrawal, deterministic access checks and audit history. AI assists with explanation; it cannot decide consent or override a DENY result. Synthetic data only; not production-ready or community-validated.
-- [AI recruitment governance case study](../ai-governance-and-internet-policy/case-study-1-ai-recruitment-governance.md): privacy, fairness, accountability and meaningful human review; a source-based case study, not an audit of a real employer.
-- [Human oversight in AI-assisted job applications](ai-assisted-decision-making-human-oversight.md): truthful self-representation, applicant control and human approval; desk-based analysis, not a live platform test.
-- [Research and analytical writing portfolio](../master-portfolio/03-research-analytical-writing.md): evidence evaluation, correction of unsupported claims and transparent limitations.
-- [Vantage Automata](../projects/vantage-automata/README.md): narrow deterministic approval prototype; adjacent evidence about bounded actions, not a digital-minds research project.
-
-These are foundations and adjacent evidence. They do not establish prior specialist expertise in consciousness science, social psychology, AI welfare or digital-minds law.
+The digital-minds report stands on its own. Existing projects and portfolio evidence remain in their current folders and keep their own descriptions. They are not repeated or presented as findings in this research report. When application preparation begins, relevant portfolio items can be selected separately through the existing portfolio index.
 
 ## 4. Learning sequence
 
