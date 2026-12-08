@@ -37,7 +37,6 @@ All six documents are self-directed public-source desk research or working resea
 - [Audit of the June 2026 AI Job-Search Platforms Report](ai-job-search-platforms/2026-report-audit-and-corrections.md) — documents unsupported rankings, source issues, pricing corrections and evidence limitations.
 - [Applied Analysis: Human Oversight in AI-Assisted Job Applications](ai-assisted-decision-making-human-oversight.md) — examines applicant authority, eligibility checks, truthful self-representation, privacy and human review; desk-based analysis, not a live platform evaluation.
 
-- [CORA AI MVP specification](../projects/cora-ai/README.md) — product scope, AI operating boundaries, architecture and handover plan; this is project documentation, not a research report.
 
 ## Research methodology
 
