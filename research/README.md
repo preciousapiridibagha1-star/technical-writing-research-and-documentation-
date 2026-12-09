@@ -5,6 +5,7 @@ This section contains research projects and the methods used to produce them. Ea
 ## Digital minds research
 
 - **[Digital Minds: Can AI Have a Mind of Its Own?](digital-minds-governance-under-uncertainty.md)** — a balanced public-source review of the arguments for and against artificial consciousness, what research says about human–AI relationships, AI welfare, and what society can do while the evidence remains uncertain. It includes direct links to the papers and research platforms used. It is a focused narrative review, not original fieldwork or a consciousness assessment.
+- **[Beyond Human-Like Behaviour: A Critical Debate on Digital Minds, Human–AI Interaction, and the Future of AI](digital-minds-critical-debate-human-ai-interaction.md)** — a debate-oriented companion that examines adaptive NPCs, apparent emotion and agency, human reliance on AI advice, privacy, digital replicas and testable research questions. It treats personal observations as starting points, not scientific proof; it is AI-assisted public-source desk research, not an experiment or systematic review.
 
 ## AI Documentation Accountability Research Collection
 
