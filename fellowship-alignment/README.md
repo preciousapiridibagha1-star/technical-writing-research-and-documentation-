@@ -42,6 +42,20 @@ The next high-value evidence addition is a rigorous humanitarian AI adoption/gov
 | **8. NetHope Humanitarian AI Research Fellowship — anchor opportunity** | Research and source evaluation, AI adoption/governance analysis, human oversight, system-risk thinking and clear research documentation. | Add a substantive humanitarian AI case study, stronger humanitarian/nonprofit domain grounding and, where feasible, verified evaluation evidence. The first pilot cohort closed in October 2026; a future cohort is not confirmed. |
 | **Tarbell Center for AI Journalism Fellowship — historical, removed** | Research, source checking, AI subject knowledge and technical explanation. | Removed at the user's direction. It is not an active application target and should not displace the NetHope anchor. |
 
+## AI economy, policy and strategic forecasting research
+
+**New shared evidence asset:** [AI, the Economy and the Future of Power (2027–2035)](../research/ai-economy-2027-2035/README.md).
+
+This research portfolio connects the existing evidence in AI governance, research and analytical writing, Nigeria-focused policy and systems thinking to a broader strategic question: how AI could reshape productivity, labour markets, firm structure, inequality, public institutions and geopolitical power through 2035.
+
+**Most relevant sections for AI safety and governance applications:**
+- [Policy and governance architecture](../research/ai-economy-2027-2035/07-policy-and-governance-architecture.md) — risk-based regulation, rights, public procurement, competition, labour and international governance.
+- [Strategic forecast, 2027–2035](../research/ai-economy-2027-2035/06-strategic-forecast-2027-2035.md) — three conditional scenarios, uncertainties, signposts and falsification conditions.
+- [Nigeria and African strategic choices](../research/ai-economy-2027-2035/08-nigeria-and-african-strategic-choices.md) — development foundations, local value capture and governance capacity.
+- [Research design and evidence standards](../research/ai-economy-2027-2035/01-research-design-and-evidence-standards.md) — source hierarchy, causal model, forecasting discipline and limitations.
+
+**Evidence boundary:** this is independent desk research and analytical synthesis. It is not original fieldwork, a peer-reviewed publication, a systematic review or a claim of professional policy employment. Forecasts are conditional judgements, not facts. The strongest application use is to demonstrate structured reasoning, source evaluation, policy analysis and strategic scenario construction.
+
 ## Shared capability map
 
 | Capability | Main repository evidence | Why it supports the portfolio |
