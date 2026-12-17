@@ -57,6 +57,17 @@ These are public-source research and analytical outputs. The individual document
 - [Human Oversight in AI-Assisted Job Applications](research/ai-assisted-decision-making-human-oversight.md)
 - [Review of G7 Guidance on SBOMs for AI](contributions/open-source/finos-g7-ai-sbom-review-2026.md) — submitted as an upstream issue discussion; awaiting response.
 
+## Strategic research — AI, the Economy and the Future of Power (2027–2035)
+
+A major evidence-led research portfolio examining how AI may reshape productivity, labour markets, firms, inequality, public institutions and geopolitical power through 2035. It includes a research methodology, empirical evidence reviews, sector analysis, three strategic scenarios, policy and governance architecture, Nigeria/Africa analysis, implementation recommendations and an annotated bibliography.
+
+- [Open the research portfolio](research/ai-economy-2027-2035/README.md)
+- [Strategic forecast: 2027–2035](research/ai-economy-2027-2035/06-strategic-forecast-2027-2035.md)
+- [Policy and governance architecture](research/ai-economy-2027-2035/07-policy-and-governance-architecture.md)
+- [Nigeria and African strategic choices](research/ai-economy-2027-2035/08-nigeria-and-african-strategic-choices.md)
+
+This is independent desk research and analytical synthesis, not original fieldwork or peer-reviewed research. It distinguishes observed evidence, institutional projections and conditional strategic judgements.
+
 ## Selected projects
 
 - [Vantage Automata](projects/vantage-automata/README.md) — narrow deterministic reminder-approval proof of concept; nine unit tests are recorded as passing. Not an AI agent or production deployment.
