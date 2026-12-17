@@ -1,3 +1,7 @@
+\n## New strategic research portfolio
+
+- [x] **AI, the Economy and the Future of Power (2027–2035):** added as a linked research collection under `research/ai-economy-2027-2035/`, with research design, productivity, labour markets, inequality/global AI divide, sectoral transformation, strategic scenarios, policy/governance architecture, Nigeria/Africa analysis, recommendations and annotated sources. Linked from the main README, Research Portfolio index and Opportunity Evidence Map. This is desk research and analytical synthesis; it is not original fieldwork or peer-reviewed research.
+
 # Master Portfolio — Progress, Verification & Next Actions
 
 **Repository:** `preciousapiridibagha1-star/technical-writing-research-and-documentation-`  
