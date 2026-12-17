@@ -2,6 +2,10 @@
 
 This section contains research projects and the methods used to produce them. Each published document identifies its question, scope, sources, method, findings, limitations and practical implications.
 
+## AI economy, policy and strategic forecasting
+
+- **[AI, the Economy and the Future of Power (2027–2035)](ai-economy-2027-2035/README.md)** — a connected research portfolio examining AI's economic effects, productivity, labour-market transformation, inequality, sectoral change, strategic scenarios, policy and governance architecture, and Nigeria/Africa's strategic choices. Includes a research design, nine substantive papers and an annotated bibliography. This is independent desk research and analytical synthesis, not original fieldwork or peer-reviewed research.
+
 ## Digital minds research
 
 - **[Digital Minds: Can AI Have a Mind of Its Own?](digital-minds-governance-under-uncertainty.md)** — a balanced public-source review of the arguments for and against artificial consciousness, what research says about human–AI relationships, AI welfare, and what society can do while the evidence remains uncertain. It includes direct links to the papers and research platforms used. It is a focused narrative review, not original fieldwork or a consciousness assessment.
