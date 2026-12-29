@@ -56,6 +56,7 @@ These are public-source research and analytical outputs. The individual document
 - [Audit of the June 2026 AI Job-Search Platforms Report](research/ai-job-search-platforms/2026-report-audit-and-corrections.md)
 - [Human Oversight in AI-Assisted Job Applications](research/ai-assisted-decision-making-human-oversight.md)
 - [Review of G7 Guidance on SBOMs for AI](contributions/open-source/finos-g7-ai-sbom-review-2026.md) — submitted as an upstream issue discussion; awaiting response.
+- [AGI, Advanced AI and the Future of Society](research/agi-and-future-of-society/README.md) — structured foundational research on AGI definitions, development pathways, uncertainty, economic and institutional implications, and evidence quality.
 
 ## Strategic research — AI, the Economy and the Future of Power (2027–2035)
 
