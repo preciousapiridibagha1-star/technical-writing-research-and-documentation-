@@ -143,6 +143,16 @@ The list prioritises primary research, official international assessments and in
 
 **Limitations:** Broad global analysis should be supplemented with current country-level sources before drawing specific conclusions about Nigeria.
 
+### 14. International Labour Organization (2025). “Generative AI and Jobs: A Refined Global Index of Occupational Exposure.”
+
+[Read the ILO publication](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure)
+
+**Use in this project:** Evidence about occupational exposure to generative AI across countries and the distinction between task transformation and full occupational automation.
+
+**Why it matters:** It provides a global task-exposure framework that can inform labour-market analysis.
+
+**Limitations:** Exposure is not a forecast of job loss. Estimates depend on occupational task descriptions and the assessment method; country-level and occupation-level differences matter.
+
 ## 5. Source-use rules
 
 - Use original research for specific empirical findings where possible.
