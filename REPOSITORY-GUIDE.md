@@ -85,6 +85,7 @@ Start at [research/README.md](research/README.md).
 - `research/ai-job-search-platforms/2026-report-audit-and-corrections.md` — audit and correction record.
 - `research/ai-job-search-platforms/ai-job-search-platforms-comparison-2026.md` — earlier comparison version retained as project history.
 - `research/research-methodology/research-methodology.md` — research approach and quality rules.
+- `research/agi-and-future-of-society/` — foundational AGI research on definitions, development pathways, uncertainty, economic and institutional implications, an evidence ledger and annotated bibliography.
 - `projects/cora-ai/architecture/AI_OPERATING_MODEL.md` — AI assistant permissions and boundaries.
 
 ## 6. Technical-writing files
