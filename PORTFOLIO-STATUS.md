@@ -1,12 +1,13 @@
 \n## New strategic research portfolio
 
 - [x] **AI, the Economy and the Future of Power (2027–2035):** added as a linked research collection under `research/ai-economy-2027-2035/`, with research design, productivity, labour markets, inequality/global AI divide, sectoral transformation, strategic scenarios, policy/governance architecture, Nigeria/Africa analysis, recommendations and annotated sources. Linked from the main README, Research Portfolio index and Opportunity Evidence Map. This is desk research and analytical synthesis; it is not original fieldwork or peer-reviewed research.
+- [x] **AGI, Advanced AI and the Future of Society:** added as a foundational research stream under `research/agi-and-future-of-society/`, with papers on AGI definitions, current AI capabilities, development pathways, disputed questions, economic and institutional implications, an evidence ledger and annotated bibliography. Linked from the main README, Research Portfolio index, Repository Guide and related AI-economy portfolio. Version 0.1 is AI-assisted desk research and requires author review and further development; it is not peer-reviewed research, original fieldwork or a systematic review.
 
 # Master Portfolio — Progress, Verification & Next Actions
 
 **Repository:** `preciousapiridibagha1-star/technical-writing-research-and-documentation-`  
 **Default branch:** `main`  
-**Navigation audit:** 15 November 2026  
+**Navigation audit:** 29 December 2026  
 **Current phase:** Unified portfolio maintenance, evidence strengthening and opportunity applications.
 
 ## Portfolio navigation
@@ -29,7 +30,7 @@ The master portfolio is consolidated on `main`. The recorded merged pull request
 
 - [x] **Area 1 — AI Systems & Practical Implementation:** Vantage Automata has a narrow deterministic local prototype and nine recorded passing unit tests. It is not a deployed AI agent or production system. Jarvis AI remains a documented concept.
 - [x] **Area 2 — AI Governance & Responsible Technology:** Nigeria Data Protection Act 2023–anchored recruitment governance analysis, human-oversight analysis and MindCommons governance design hypothesis are documented. They are desk research/design work, not legal advice, an organisational audit or community-validated work.
-- [x] **Area 3 — Research & Analytical Writing:** Nigeria-focused research, AI job-platform comparison and claim-audit materials are present. These are public-source desk research, not systematic reviews or original field research.
+- [x] **Area 3 — Research & Analytical Writing:** Nigeria-focused research, AI job-platform comparison and claim-audit materials are present, alongside the new [AGI foundational research stream](research/agi-and-future-of-society/README.md). The AGI stream is a version 0.1 AI-assisted desk-research draft and should be substantively reviewed before external use. These are public-source desk research, not systematic reviews or original field research.
 - [x] **Area 4 — Internet Governance & Digital Policy:** Nigeria-focused meaningful-access policy work is present. This is public-source desk research, not original household research or live platform/payment testing.
 - [x] **Area 5 — Technical Writing & Documentation:** Overview, FAQ, user-guide, research-brief and documentation-review samples are present. Category-level samples are not vendor-verified documentation.
 - [x] **Area 6 — Project & Programme Delivery:** Vantage scope, requirements, workflow, risk controls, implementation record and test evidence are documented as self-directed work.
