@@ -23,6 +23,24 @@ The revised [Nigeria-focused research brief](../research/talent-paradox-skilled-
 
 The brief distinguishes national remittance estimates from the effects of skilled migration; identifies that a seven-country platform-work figure is not Nigeria-only; and treats a qualitative study of 23 Nigerian platform workers as contextual evidence, not a nationally representative survey.
 
+
+## Evidence project C: AGI, Advanced AI and the Future of Society
+
+**Status:** Version 0.1 foundational research draft; AI-assisted public-source desk research, not peer-reviewed research, original fieldwork or a systematic review.
+
+The [AGI research stream](../research/agi-and-future-of-society/README.md) is a connected set of papers examining how AGI is defined, how it differs from current general-purpose AI, which development pathways researchers consider plausible, what remains uncertain, and what economic and institutional changes could follow.
+
+The package includes:
+- [AGI definitions and current AI comparison](../research/agi-and-future-of-society/01-defining-agi-and-comparing-current-ai.md)
+- [Possible pathways towards AGI](../research/agi-and-future-of-society/02-pathways-towards-agi.md)
+- [Uncertainty and disputed questions](../research/agi-and-future-of-society/03-uncertainty-and-disputed-questions.md)
+- [Economic and institutional implications](../research/agi-and-future-of-society/04-economic-and-institutional-implications.md)
+- [Evidence ledger and research agenda](../research/agi-and-future-of-society/05-evidence-ledger-and-research-agenda.md)
+- [Annotated bibliography](../research/agi-and-future-of-society/sources-and-annotated-bibliography.md)
+
+The work distinguishes observed capability and economic evidence from forecasts, scenarios and speculation. It does not claim to establish an AGI arrival date, conduct original experiments or demonstrate that current AI systems meet a universal AGI threshold. The author should review the cited source material and substantively revise the draft before presenting it as a final independent publication.
+
+## Evidence project B: The Talent Paradox
 ### Evidence discipline
 
 For each important claim, record:
