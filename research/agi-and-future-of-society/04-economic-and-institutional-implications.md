@@ -71,7 +71,7 @@ However, generating a plausible hypothesis is not the same as producing a verifi
 
 An occupation is made up of multiple tasks. AI may automate some tasks, complement others, create new tasks and change the skills required. Exposure indices identify where work may be affected; they are not direct predictions of unemployment.
 
-The ILO's 2025 global index found that a substantial share of employment has some exposure to generative AI, while concluding that transformation is more likely than complete replacement for most occupations. The ILO's 2026 review then examined emerging empirical outcomes and found limited evidence of large-scale displacement so far.
+The [ILO's 2025 global index](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure) found that a substantial share of employment has some exposure to generative AI, while concluding that transformation is more likely than complete replacement for most occupations. The ILO's 2026 review then examined emerging empirical outcomes and found limited evidence of large-scale displacement so far.
 
 ### 4.2 Entry-level work and career pathways
 
