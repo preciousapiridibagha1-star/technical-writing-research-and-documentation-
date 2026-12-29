@@ -23,6 +23,35 @@ The revised [Nigeria-focused research brief](../research/talent-paradox-skilled-
 
 The brief distinguishes national remittance estimates from the effects of skilled migration; identifies that a seven-country platform-work figure is not Nigeria-only; and treats a qualitative study of 23 Nigerian platform workers as contextual evidence, not a nationally representative survey.
 
+### Evidence discipline
+
+For each important claim, record:
+- The exact claim being checked.
+- The source and whether it is primary or secondary.
+- Publication/update date and access date.
+- Geography and user group to which the claim applies.
+- Whether it is a provider statement, independent evidence or an inference.
+- Counter-evidence, uncertainty and missing information.
+
+### Analysis, not just description
+
+A comparison should explain why a feature matters. A platform may advertise remote roles, but that does not establish that an employer accepts applicants residing in Nigeria. A free plan may exist, but its usefulness depends on limits and current terms. A digital-work participation statistic may be multi-country, not specific to Nigeria. Those distinctions materially change the conclusion.
+
+### What remains weak or unverified
+
+- No live platform signup, payment or application flow has been tested.
+- App-store availability does not prove support or job eligibility in Nigeria.
+- The Talent Paradox is focused desk research, not a systematic review or original field study.
+- The cited qualitative study and multi-country survey cannot establish national prevalence or causation.
+- Prices and product features can change and must be rechecked before a purchase decision.
+
+### Improved solution and next evidence
+
+The next research increment should test selected platforms using a documented, lawful account/device setup and a controlled checklist, if resources and eligibility permit. For migration and digital labour, a stronger study would add comparable Nigeria-specific labour-market data and original worker interviews, with appropriate research ethics.
+
+### What this demonstrates
+
+The work demonstrates question framing, source evaluation, claim correction, comparison, geographical caution and transparent limitation-setting. It does not claim a universal platform winner, causal migration findings or hands-on testing that has not occurred.
 
 ## Evidence project C: AGI, Advanced AI and the Future of Society
 
