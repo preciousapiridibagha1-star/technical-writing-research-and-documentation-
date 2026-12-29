@@ -18,6 +18,10 @@ The strategic question is therefore distributional and institutional: **who capt
 
 This portfolio develops that argument across nine linked research papers and a source register. It gives special attention to emerging economies and Nigeria because global AI value creation is highly concentrated while many countries face infrastructure, skills, capital and representation constraints. The World Bank identifies connectivity, compute, context (locally relevant data) and competency (skills) as foundational conditions; UNCTAD documents a wider AI divide in research, infrastructure and governance participation. [World Bank, 2025 report](https://www.worldbank.org/en/publication/dptr2025-ai-foundations/report) · [UNCTAD, 2025](https://unctad.org/publication/technology-and-innovation-report-2025)
 
+## Relationship to the AGI research stream
+
+This portfolio is complemented by [AGI, Advanced AI and the Future of Society](../agi-and-future-of-society/README.md). The AGI stream examines competing definitions, capability development pathways and the uncertainties around whether and when systems may meet an AGI threshold. This 2027–2035 portfolio retains the broader economic and policy focus: it examines how AI capability at different levels could affect productivity, work, firms, inequality, public institutions and geopolitical power. The two streams are linked but maintain separate research questions to avoid duplicating analysis.
+
 ## Main research question
 
 How could increasingly capable AI systems reshape productivity, labour markets, firms, inequality, public institutions and geopolitical power between 2027 and 2035, and what policy choices could make those changes broadly beneficial?
