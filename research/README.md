@@ -6,6 +6,18 @@ This section contains research projects and the methods used to produce them. Ea
 
 - **[AI, the Economy and the Future of Power (2027–2035)](ai-economy-2027-2035/README.md)** — a connected research portfolio examining AI's economic effects, productivity, labour-market transformation, inequality, sectoral change, strategic scenarios, policy and governance architecture, and Nigeria/Africa's strategic choices. Includes a research design, nine substantive papers and an annotated bibliography. This is independent desk research and analytical synthesis, not original fieldwork or peer-reviewed research.
 
+## AGI, advanced AI and the future of society
+
+- **[AGI, Advanced AI and the Future of Society](agi-and-future-of-society/README.md)** — a connected foundational research stream examining competing AGI definitions, differences from current general-purpose AI, possible development pathways, unresolved disputes, and potential economic and institutional implications. It includes an evidence ledger and annotated bibliography. This is AI-assisted public-source desk research, not peer-reviewed research, original fieldwork or a systematic review.
+- [01. Defining AGI and comparing current AI](agi-and-future-of-society/01-defining-agi-and-comparing-current-ai.md)
+- [02. Possible pathways towards AGI](agi-and-future-of-society/02-pathways-towards-agi.md)
+- [03. What remains uncertain and disputed](agi-and-future-of-society/03-uncertainty-and-disputed-questions.md)
+- [04. Economic and institutional implications](agi-and-future-of-society/04-economic-and-institutional-implications.md)
+- [05. Evidence ledger and research agenda](agi-and-future-of-society/05-evidence-ledger-and-research-agenda.md)
+- [Sources and annotated bibliography](agi-and-future-of-society/sources-and-annotated-bibliography.md)
+
+This stream complements the broader [AI, the Economy and the Future of Power (2027–2035)](ai-economy-2027-2035/README.md) portfolio. It focuses more closely on the definition, measurement and possible development of AGI; the broader portfolio examines economic and policy change across a wider range of AI capability scenarios.
+
 ## Digital minds research
 
 - **[Digital Minds: Can AI Have a Mind of Its Own?](digital-minds-governance-under-uncertainty.md)** — a balanced public-source review of the arguments for and against artificial consciousness, what research says about human–AI relationships, AI welfare, and what society can do while the evidence remains uncertain. It includes direct links to the papers and research platforms used. It is a focused narrative review, not original fieldwork or a consciousness assessment.
